@@ -1,0 +1,11 @@
+C:\Users\julia\OneDrive\Desktop\dio.me\desafios\DESENVOLVIMENTO\DOTNET_SINTAXE\sintaxe_basica_dot.NET\SintaxesFundamentos\bin\Debug\net9.0\SintaxesFundamentos.deps.json
+C:\Users\julia\OneDrive\Desktop\dio.me\desafios\DESENVOLVIMENTO\DOTNET_SINTAXE\sintaxe_basica_dot.NET\SintaxesFundamentos\bin\Debug\net9.0\SintaxesFundamentos.dll
+C:\Users\julia\OneDrive\Desktop\dio.me\desafios\DESENVOLVIMENTO\DOTNET_SINTAXE\sintaxe_basica_dot.NET\SintaxesFundamentos\bin\Debug\net9.0\SintaxesFundamentos.pdb
+C:\Users\julia\OneDrive\Desktop\dio.me\desafios\DESENVOLVIMENTO\DOTNET_SINTAXE\sintaxe_basica_dot.NET\SintaxesFundamentos\obj\Debug\net9.0\SintaxesFundamentos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julia\OneDrive\Desktop\dio.me\desafios\DESENVOLVIMENTO\DOTNET_SINTAXE\sintaxe_basica_dot.NET\SintaxesFundamentos\obj\Debug\net9.0\SintaxesFundamentos.AssemblyInfoInputs.cache
+C:\Users\julia\OneDrive\Desktop\dio.me\desafios\DESENVOLVIMENTO\DOTNET_SINTAXE\sintaxe_basica_dot.NET\SintaxesFundamentos\obj\Debug\net9.0\SintaxesFundamentos.AssemblyInfo.cs
+C:\Users\julia\OneDrive\Desktop\dio.me\desafios\DESENVOLVIMENTO\DOTNET_SINTAXE\sintaxe_basica_dot.NET\SintaxesFundamentos\obj\Debug\net9.0\SintaxesFundamentos.csproj.CoreCompileInputs.cache
+C:\Users\julia\OneDrive\Desktop\dio.me\desafios\DESENVOLVIMENTO\DOTNET_SINTAXE\sintaxe_basica_dot.NET\SintaxesFundamentos\obj\Debug\net9.0\SintaxesFundamentos.dll
+C:\Users\julia\OneDrive\Desktop\dio.me\desafios\DESENVOLVIMENTO\DOTNET_SINTAXE\sintaxe_basica_dot.NET\SintaxesFundamentos\obj\Debug\net9.0\refint\SintaxesFundamentos.dll
+C:\Users\julia\OneDrive\Desktop\dio.me\desafios\DESENVOLVIMENTO\DOTNET_SINTAXE\sintaxe_basica_dot.NET\SintaxesFundamentos\obj\Debug\net9.0\SintaxesFundamentos.pdb
+C:\Users\julia\OneDrive\Desktop\dio.me\desafios\DESENVOLVIMENTO\DOTNET_SINTAXE\sintaxe_basica_dot.NET\SintaxesFundamentos\obj\Debug\net9.0\ref\SintaxesFundamentos.dll

@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": ".NET 9 Launch (console)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "DOTNET_SINTAXE/bin/Debug/net9.0/sintaxe_basica_dot.NET.dll",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": ".NET 9 Attach",
+      "type": "coreclr",
+      "request": "attach"
+    }
+  ]
+}

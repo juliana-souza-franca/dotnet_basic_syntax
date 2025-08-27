@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "sintaxe_basica_dot.NET/1.0.0": {
+        "dependencies": {
+          "SintaxesFundamentos": "1.0.0"
+        },
+        "runtime": {
+          "sintaxe_basica_dot.NET.dll": {}
+        }
+      },
+      "SintaxesFundamentos/1.0.0": {
+        "runtime": {
+          "SintaxesFundamentos.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "sintaxe_basica_dot.NET/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SintaxesFundamentos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
